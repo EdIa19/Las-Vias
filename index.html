@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú Digital - Las Vías</title>
+    <style>
+        body {
+            background-color: #121212;
+            color: white;
+            font-family: 'Segoe UI', sans-serif;
+            margin: 0;
+            text-align: center;
+        }
+
+        .header {
+            padding: 20px;
+            background: #000;
+            border-bottom: 2px solid #5d8a31; /* Verde como tus títulos */
+        }
+
+        .logo { width: 80px; }
+
+        .instruccion {
+            font-size: 0.9rem;
+            color: #888;
+            margin: 15px 0;
+        }
+
+        /* Contenedor de las imágenes */
+        .menu-visual {
+            padding: 10px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .seccion-card {
+            background: #1e1e1e;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+        }
+
+        .etiqueta {
+            background: #5d8a31;
+            padding: 10px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .menu-img {
+            width: 100%;
+            display: block;
+            height: auto;
+        }
+
+        .footer {
+            padding: 30px;
+            font-size: 0.8rem;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        
+        <h1 style="margin:5px 0; font-size: 1.5rem;">RESTAURANT BAR "LAS VÍAS"</h1>
+    </div>
+
+    <p class="instruccion">Desliza para ver nuestra variedad</p>
+
+    <div class="menu-visual">
+        
+        <div class="seccion-card">
+            <div class="etiqueta">Vinos y Licores</div>
+            <img src="menu1.jpg" class="menu-img" alt="Copeo y Botellas">
+        </div>
+
+        <div class="seccion-card">
+            <div class="etiqueta">Cervezas y Preparados</div>
+            <img src="menu2.jpg" class="menu-img" alt="Cerveza y Ron">
+        </div>
+
+        <div class="seccion-card">
+            <div class="etiqueta">Refrescos y Coctelería</div>
+            <img src="menu3.jpg" class="menu-img" alt="Bebidas sin alcohol">
+        </div>
+
+    </div>
+
+    <div class="footer">
+        <p>© 2026 Restaurant Bar "Las Vías" <br> La tradición continúa</p>
+    </div>
+
+</body>
+</html>
